@@ -67,7 +67,7 @@ WSGI_APPLICATION = 'cafeteria.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'amadablan_bd',
+        'NAME': 'defaultdb',
         'USER': 'avnadmin',
         'PASSWORD': 'AVNS_L_gkEEcS3h39FiV_2G3',
         'HOST': 'mysql-1f3b6cb4-carrasco-16c7.k.aivencloud.com',
