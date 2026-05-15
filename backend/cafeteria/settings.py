@@ -117,7 +117,7 @@ SIMPLE_JWT = {
 
 # CORS
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:4200",
+    "https://frontend-rho-five-61.vercel.app",
     "http://127.0.0.1:4200",
 ]
 CORS_ALLOW_CREDENTIALS = True
